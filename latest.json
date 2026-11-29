@@ -1,9 +1,9 @@
 {
-  "version": "v1.6.1",
-  "notes": "• 优化：奖惩中心的「已完成惩罚」改为默认折叠，点击右侧箭头即可展开/收起（适配简约与可爱双风格）",
-  "apkSize": 2724076,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.6.1/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.1/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.1/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.6.1"
+  "version": "v1.6.2",
+  "notes": "• 修复：调正简笔画可爱风下「奖励兑换商店」入口图标的角度，视觉更端正整齐",
+  "apkSize": 2724072,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.6.2/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.2/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.2/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.6.2"
 }
