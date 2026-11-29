@@ -1,9 +1,9 @@
 {
-  "version": "v1.6.3",
-  "notes": "• 新增：课程表支持「教务系统网页一键导入」（纯本地内置浏览器登录，不保存任何账号密码，完整适配强智 jsxsd 新/旧版、正方等主流 12 节制教务课表）\n• 新增：抓取完成后提供「导入预览确认」弹窗，可核对课程节次/周次/教室并选择「覆盖当前学期」或「合并追加」\n• 优化：导入弹窗自动记住你上次输入的教务网址，同时保留本地 CSV 文件导入方式",
-  "apkSize": 2738678,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.6.3/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.3/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.3/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.6.3"
+  "version": "v1.6.4",
+  "notes": "• 修复：允许教务导入内置浏览器访问 http:// 协议的校园教务网页与跳转链接（解决 ERR_CLEARTEXT_NOT_PERMITTED 报错）",
+  "apkSize": 2738674,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.6.4/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.4/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.4/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.6.4"
 }
