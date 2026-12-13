@@ -1,9 +1,9 @@
 {
-  "version": "v1.8.0",
-  "notes": "• 新增：「日历」全面升级为「年 | 月 | 周 | 日手账」四视图，打造 365 天电子手账体验\n• 新增：「年视图」12 个月缩略全年日历，标注日程/手账圆点，点击任意月份秒跳月计划\n• 新增：「月计划」增加可勾选的本月目标与格纹本月备忘；「周计划」增加本周重点与每日主题标签\n• 新增：「日手账（每日一页）」集成天气、8杯喝水、5档心情、7月亮睡眠微打卡、今日重点 Top 3、三餐记录、今日小确幸、格纹自由日记与可展开 05:00~23:00 时间轴",
-  "apkSize": 2746294,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.8.0/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.8.0/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.8.0/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.8.0"
+  "version": "v2.0.0",
+  "notes": "• 重大更新（拾光 2.0 电子手账全面上线）：\n• 新增：底栏「纪念日」升级为「手账」功能目录 Index，九宫格收纳纪念日、习惯追踪（1~31号月度涂色打卡矩阵）、阅读书架、观影、美食、旅行、心愿、随手笔记与简易财务，并附 12 个月快捷跳转\n• 新增：「日历」升级为「年 | 月 | 周 | 日手账」四视图：全年缩略年历、月目标与备忘、周重点与每日主题、每日一页手账（天气/8杯喝水/5档心情/7月亮睡眠/Top3/三餐/小确幸/格纹自由日记/可展开时间轴）\n• 新增：第 3 套 UI 风格「莫兰迪格纹风」（雾霾蓝 / 香芋紫 / 鼠尾草绿 / 暖杏色，含深浅模式并同步桌面小组件）\n• 重构：全面取消奖惩积分制，改为每完成 2 个任务自动抽 1 个奖励、每少完成 1 个任务自动抽 1 个惩罚",
+  "apkSize": 2760039,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.0/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.0/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.0/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.0"
 }
