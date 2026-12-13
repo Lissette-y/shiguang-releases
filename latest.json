@@ -1,9 +1,9 @@
 {
-  "version": "v2.0.1",
-  "notes": "• 奖惩中心优化（v2.0.1）：\n• 新增：「抵消」功能 — 支持使用 1 个待兑现奖励抵消 1 个待履行惩罚，并在清单与流水记录中清晰标注「已抵消」\n• 调整：奖励自动抽取门槛调整为每完成 5 个任务自动抽取 1 个奖励（同步更新首页、底栏角标与 5 格进度条）",
-  "apkSize": 2761575,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.1/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.1/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.1/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.1"
+  "version": "v2.0.2",
+  "notes": "• 体验优化（v2.0.2）：\n• 优化：习惯追踪矩阵进入时自动将「今天」对齐到最前端并高亮当日整列，点击打卡时保持当前横向滚动位置不跳回月初，并支持点击「今天」一键回到当日",
+  "apkSize": 2761931,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.2/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.2/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.2/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.2"
 }
