@@ -1,9 +1,9 @@
 {
-  "version": "v2.1.0",
-  "notes": "• 拾光 v2.1.0 全面打通与体验升级：\n• 调整：奖励回归纯正向「积分制」（完成待办/打卡/习惯/专注赚积分，在奖励兑换商店自由兑换），惩罚保持自动抽盲盒不变且绝不扣分；「抵消」支持直接消耗积分抵消待履行惩罚（默认 50 分，可自定义）\n• 新增：日手账合并「今日待办」卡片（不合并课表），可在日手账直接勾选完成并赚积分\n• 新增：今日概览首页新增「今日习惯」一键快捷打卡胶囊条，每次习惯打卡奖励 +5 积分\n• 升级：「随手笔记」与「旅行手账」升级为整页格纹/横线笔记本，支持自动保存、字数统计与页内多图粘贴\n• 新增：「手账」目录新增「拾光相册」，自动汇聚展示日手账与各手账模块贴过的所有照片，同时清理过时的纪念日角标",
-  "apkSize": 2777299,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.0/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.0/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.0/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.0"
+  "version": "v2.1.1",
+  "notes": "• 奖励兑换商店优化（v2.1.1）：\n• 新增：奖励兑换商店的每个商品卡片新增编辑按钮，可随时修改奖励名称、兑换所需积分与备注说明",
+  "apkSize": 2777479,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.1/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.1/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.1/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.1"
 }
