@@ -1,9 +1,9 @@
 {
-  "version": "v1.6.4",
-  "notes": "• 修复：允许教务导入内置浏览器访问 http:// 协议的校园教务网页与跳转链接（解决 ERR_CLEARTEXT_NOT_PERMITTED 报错）",
-  "apkSize": 2738674,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.6.4/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.4/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.6.4/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.6.4"
+  "version": "v1.7.0",
+  "notes": "• 重构：全面移除奖惩积分制，升级为「任务自动抽盲盒」机制（每完成 2 个任务自动抽取 1 个奖励，每少完成 1 个任务自动抽取 1 个惩罚）\n• 新增：奖惩中心上线「下一份奖励进度条 (0/2～2/2)」、「待兑现奖励清单」与「奖励池」独立卡片页（原有自定义商品自动无损迁入奖励池）\n• 优化：昨日漏打卡与逾期待办自动按每项抽 1 个惩罚加入待履行清单（支持勾选履行或撤销误判），今日概览/计划待办/专注统计/桌面小组件同步去除全部积分提示",
+  "apkSize": 2738578,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v1.7.0/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.7.0/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v1.7.0/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v1.7.0"
 }
