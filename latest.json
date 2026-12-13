@@ -1,9 +1,9 @@
 {
-  "version": "v2.0.4",
-  "notes": "• 阅读书架升级（v2.0.4）：\n• 新增：每本书的读书笔记拆分为「摘抄」与「读书笔记」两大独立整页模块，支持从编辑书籍弹窗与书架卡片一键进入并随时互切\n• 新增：「摘抄」整页模块支持记录书中原文（可选页码/章节）并在下方附上点评，每条点评均支持一键折叠与展开\n• 新增：「读书笔记」整页模块升级为横线/格纹整页笔记本，边写边自动保存并实时统计字数（原有书籍笔记内容自动无损保留）",
-  "apkSize": 2772431,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.4/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.4/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.4/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.4"
+  "version": "v2.1.0",
+  "notes": "• 拾光 v2.1.0 全面打通与体验升级：\n• 调整：奖励回归纯正向「积分制」（完成待办/打卡/习惯/专注赚积分，在奖励兑换商店自由兑换），惩罚保持自动抽盲盒不变且绝不扣分；「抵消」支持直接消耗积分抵消待履行惩罚（默认 50 分，可自定义）\n• 新增：日手账合并「今日待办」卡片（不合并课表），可在日手账直接勾选完成并赚积分\n• 新增：今日概览首页新增「今日习惯」一键快捷打卡胶囊条，每次习惯打卡奖励 +5 积分\n• 升级：「随手笔记」与「旅行手账」升级为整页格纹/横线笔记本，支持自动保存、字数统计与页内多图粘贴\n• 新增：「手账」目录新增「拾光相册」，自动汇聚展示日手账与各手账模块贴过的所有照片，同时清理过时的纪念日角标",
+  "apkSize": 2777299,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.0/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.0/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.0/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.0"
 }
