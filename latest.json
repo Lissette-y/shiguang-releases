@@ -1,9 +1,9 @@
 {
-  "version": "v2.0.2",
-  "notes": "• 体验优化（v2.0.2）：\n• 优化：习惯追踪矩阵进入时自动将「今天」对齐到最前端并高亮当日整列，点击打卡时保持当前横向滚动位置不跳回月初，并支持点击「今天」一键回到当日",
-  "apkSize": 2761931,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.2/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.2/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.2/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.2"
+  "version": "v2.0.3",
+  "notes": "• 手账照片功能上线（v2.0.3）：\n• 新增：日手账「自由记录」支持附上最多 9 张今日照片，阅读书架、观影、美食、旅行、心愿清单与随手笔记均支持附上最多 6 张照片（阅读书架首张照片自动作为封面展示）\n• 新增：点击任意照片支持全屏高清大图预览（支持返回键退出），自动智能压缩并存入本地 IndexedDB，导出/恢复备份时同步保留手账照片\n• 优化：Android 原生图片选择器自动直达相册并支持一次多选照片",
+  "apkSize": 2767519,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.3/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.3/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.3/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.3"
 }
