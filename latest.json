@@ -1,9 +1,9 @@
 {
-  "version": "v2.1.1",
-  "notes": "• 奖励兑换商店优化（v2.1.1）：\n• 新增：奖励兑换商店的每个商品卡片新增编辑按钮，可随时修改奖励名称、兑换所需积分与备注说明",
-  "apkSize": 2777479,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.1/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.1/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.1/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.1"
+  "version": "v2.1.2",
+  "notes": "• 体验优化（v2.1.2）：\n• 优化：删除随手笔记、旅行手记及书籍/观影/美食/心愿/财务等手账记录时新增二级确认弹窗，防止误触丢失内容",
+  "apkSize": 2777687,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.2/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.2/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.2/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.2"
 }
