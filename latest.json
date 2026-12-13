@@ -1,9 +1,9 @@
 {
-  "version": "v2.0.3",
-  "notes": "• 手账照片功能上线（v2.0.3）：\n• 新增：日手账「自由记录」支持附上最多 9 张今日照片，阅读书架、观影、美食、旅行、心愿清单与随手笔记均支持附上最多 6 张照片（阅读书架首张照片自动作为封面展示）\n• 新增：点击任意照片支持全屏高清大图预览（支持返回键退出），自动智能压缩并存入本地 IndexedDB，导出/恢复备份时同步保留手账照片\n• 优化：Android 原生图片选择器自动直达相册并支持一次多选照片",
-  "apkSize": 2767519,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.3/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.3/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.3/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.3"
+  "version": "v2.0.4",
+  "notes": "• 阅读书架升级（v2.0.4）：\n• 新增：每本书的读书笔记拆分为「摘抄」与「读书笔记」两大独立整页模块，支持从编辑书籍弹窗与书架卡片一键进入并随时互切\n• 新增：「摘抄」整页模块支持记录书中原文（可选页码/章节）并在下方附上点评，每条点评均支持一键折叠与展开\n• 新增：「读书笔记」整页模块升级为横线/格纹整页笔记本，边写边自动保存并实时统计字数（原有书籍笔记内容自动无损保留）",
+  "apkSize": 2772431,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.0.4/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.4/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.0.4/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.0.4"
 }
