@@ -1,9 +1,9 @@
 {
-  "version": "v2.2.1",
-  "notes": "• 界面精简优化（v2.2.1）：\n• 优化：将「习惯追踪」和「奖励兑换商店」的删除按钮合并收纳进各自的编辑弹窗左下角，卡片和表格界面更清爽、更不易误触",
-  "apkSize": 2786706,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.2.1/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.1/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.1/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.2.1"
+  "version": "v2.2.2",
+  "notes": "• 排版细节修复（v2.2.2）：\n• 修复：月历下方「当日日程」卡片在手机端日期标题折行（「周一」被拆成两行）与右侧「手账 / + 日程」按钮上下堆叠的问题，改为单行清爽对齐\n• 优化：月历不再显示整行多余的下月灰色日期，月视图更紧凑美观",
+  "apkSize": 2786922,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.2.2/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.2/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.2/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.2.2"
 }
