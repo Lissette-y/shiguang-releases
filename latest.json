@@ -1,9 +1,9 @@
 {
-  "version": "v2.1.2",
-  "notes": "• 体验优化（v2.1.2）：\n• 优化：删除随手笔记、旅行手记及书籍/观影/美食/心愿/财务等手账记录时新增二级确认弹窗，防止误触丢失内容",
-  "apkSize": 2777687,
-  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.1.2/shiguang-app.apk",
-  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.2/apk/shiguang-app.apk",
-  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.1.2/apk/shiguang-app.apk",
-  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.1.2"
+  "version": "v2.2.0",
+  "notes": "• 拾光 v2.2.0 全面性能提质与实用功能升级：\n• 性能优化：手账与笔记打字改为 350ms 防抖保存且不再触发桌面小组件刷新（切后台/返回自动落盘），整页笔记本升级为自动撑高消除双层滚动，退出空白笔记自动清理草稿\n• 交互升级：全应用统一为随皮肤变色的内置确认弹窗（覆盖课程/日程/待办/子任务/奖励商品/笔记等所有删除操作）；导出备份支持「含照片完整备份 / 仅文字轻量备份」二选一\n• 新增：顶栏「🔍 站内全局搜索」，一键检索笔记、书籍与摘抄、日手账、待办、计划与日程并直达原页\n• 升级：「拾光相册」按月份时间轴分组，支持点击来源或大图底部按钮直达原手账；「简易财务」支持按月切换账单与分类支出占比；「习惯追踪」支持编辑改名换色与连续打卡天数（🔥Streak）；随手笔记/旅行手记支持置顶，读书摘抄支持一键全部折叠/展开点评",
+  "apkSize": 2786726,
+  "apkUrl": "https://github.com/Lissette-y/shiguang-releases/releases/download/v2.2.0/shiguang-app.apk",
+  "cdnFastlyUrl": "https://fastly.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.0/apk/shiguang-app.apk",
+  "cdnUrl": "https://cdn.jsdelivr.net/gh/Lissette-y/shiguang-releases@v2.2.0/apk/shiguang-app.apk",
+  "htmlUrl": "https://github.com/Lissette-y/shiguang-releases/releases/tag/v2.2.0"
 }
